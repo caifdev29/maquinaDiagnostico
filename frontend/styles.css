@@ -1,0 +1,127 @@
+/* Importación de fuente moderna */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+:root {
+  --primary-blue: #2c3e50;
+  --medical-cyan: #3498db;
+  --accent-green: #27ae60;
+  --bg-color: #f0f4f8;
+  --card-bg: #ffffff;
+  --text-main: #34495e;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Header Estilizado */
+header {
+  background-color: var(--primary-blue);
+  width: 100%;
+  color: white;
+  text-align: center;
+  padding: 1.5rem 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  margin: 0;
+  font-weight: 300;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Contenedor Principal */
+body>div {
+  background: var(--card-bg);
+  width: 90%;
+  max-width: 600px;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  border-top: 5px solid var(--medical-cyan);
+}
+
+h2 {
+  color: var(--primary-blue);
+  font-weight: 600;
+  margin-top: 0;
+}
+
+/* Formulario de Síntomas */
+#symptomForm {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #eee;
+}
+
+input[type="checkbox"] {
+  accent-color: var(--medical-cyan);
+  transform: scale(1.2);
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+label {
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: color 0.2s;
+}
+
+label:hover {
+  color: var(--medical-cyan);
+}
+
+/* Botón de Acción */
+button[type="submit"] {
+  background-color: var(--medical-cyan);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.1s;
+  margin-top: 1rem;
+}
+
+button[type="submit"]:hover {
+  background-color: #2980b9;
+}
+
+button[type="submit"]:active {
+  transform: translateY(2px);
+}
+
+/* Sección de Resultados */
+#disease {
+  color: var(--accent-green);
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+#recomendations {
+  background: #f9fbfc;
+  padding: 1rem;
+  border-left: 4px solid var(--accent-green);
+  font-style: italic;
+  line-height: 1.6;
+}
+
+footer {
+  margin-top: auto;
+  padding: 2rem;
+  font-size: 0.8rem;
+  color: #95a5a6;
+}

@@ -1,0 +1,10 @@
+# --- Haskell / Stack ---
+# Ignora la carpeta de compilación de Stack (la más importante en tu caso)
+.stack-work/
+backend/.stack-work/
+
+# Carpetas de distribución y logs
+*.md
+LICENSE
+stack.yaml
+stack.yaml.lock
